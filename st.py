@@ -4,7 +4,7 @@ from PIL import Image
 import numpy as np
 
 #load model
-model = tf.keras.models.load_model("C:/Users/PC1/Desktop/EuroSat/EuroSat.h5")
+model = tf.keras.models.load_model("EuroSat.h5")
 #load image
 upload_image = st.file_uploader("select image" , type=['jpg' , 'jpeg' ,'png'])
 class_names = ["AnnualCrop","Forest","HerbaceousVegetation","Highway","Industrial","Pasture","PermanentCrop","Residential","River","SeaLake"]
